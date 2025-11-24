@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Gerenciamento de Filmes</title>
+    <!-- Link para o arquivo CSS externo -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+	<div id="Tabeladecadastro">
+    <h1>Adicionar Novo Filme</h1>
+	<br>
+    <form id="addFilmForm">
+		<br>	
+        <label for="titulo">Título:</label>
+		<br>
+        <input type="text" id="titulo" name="titulo" required>
+        <br>
+        <label for="diretor">Diretor:</label>
+		<br>
+        <input type="text" id="diretor" name="diretor" required>
+        <br>
+		<label for="ano">Ano de lançamento:</label>
+		<br>
+		<input type="number" id="ano" name="ano" min="1900" max="2025" required>
+		<br>
+		<label for="genero">Gênero:</label>
+		<br>
+		<input type="text" id="genero" name="genero" required>
+		<br>
+		<label for="classificacao">Classificação:</label>
+		<br>
+		<input type="number" id="classificacao" name="classificacao" min="0" max="18" required>
+		<br>
+		<label for="duracao">Duração (minutos):</label>
+		<br>
+		<input type="number" id="duracao" name="duracao" min="1" max="300" required>
+
+		
+		
+		<br>
+        <button type="submit">Adicionar Filme</button>
+    </form>
+	</div>
+    <div id="ListaFilmes">
+    <h1>Lista de Filmes</h1>
+    </div>
+    <button id="getAllFilmsBtn">Obter Todos os Filmes</button>
+
+    <table id="FilmsTable">
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Título</th>
+                <th>Diretor</th>
+				<th>Ano de lançamento</th>
+				<th>Gênero</th>
+				<th>Classificação</th>
+				<th>Duração</th>
+            </tr>
+        </thead>
+        <tbody>
+        </tbody>
+    </table>
+
+    <script src="script.js"></script>
+</body>
+</html>
